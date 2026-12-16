@@ -1,0 +1,20 @@
+{
+  "name": "pytime",
+  "package": "python-time",
+  "version": "1.0.0",
+  "title": "مكتبة pytime للغة APL",
+  "description": "مكتبة pytime للغة APL. كلمات عربية للغة APL تلف حزمة pytime.",
+  "entry": "pytime_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "python-time"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pytime"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pytime"
+}
